@@ -2,6 +2,10 @@
 
 Mid-century modernism for the working desk. A theme for [Helix](https://helix-editor.com), in light and dark.
 
+[![Helix in Knurl Poster, light and dark](https://knurl-theme.github.io/helix/readme.webp)](https://knurl-theme.github.io/#helix)
+
+[See all four themes](https://knurl-theme.github.io/#helix)
+
 ## Install
 
 Download the themes into Helix's theme folder:
