@@ -1,0 +1,34 @@
+{
+	"light": {
+		"editor": "gray-100",
+		"chrome": "gray-97",
+		"line": "gray-91",
+		"hover": "gray-95",
+		"heading": "gray-23",
+		"text": "gray-32",
+		"quiet": "gray-48",
+		"faint": "gray-50",
+		"gutter": "gray-56",
+		"guide-active": "gray-77",
+		"selection": "selected",
+		"popup": "gray-95",
+		"picked": "gray-91",
+		"mode": "gray-87"
+	},
+	"dark": {
+		"editor": "gray-20",
+		"chrome": "gray-23",
+		"line": "gray-28",
+		"hover": "gray-28",
+		"heading": "gray-97",
+		"text": "gray-87",
+		"quiet": "gray-77",
+		"faint": "gray-71",
+		"gutter": "gray-65",
+		"guide-active": "gray-48",
+		"selection": "mark",
+		"popup": "gray-25",
+		"picked": "gray-32",
+		"mode": "gray-38"
+	}
+}

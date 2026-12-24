@@ -1,0 +1,19 @@
+# Rebuilds from the Knurl palette when the palette changes or this repository is pushed, and releases when something changed.
+name: Release
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency: release
+
+permissions:
+  contents: write
+
+jobs:
+  theme:
+    uses: knurl-theme/palette/.github/workflows/theme.yml@main
+    with:
+      published: "themes README.md LICENSE"
+      package: tar -czf knurl.tar.gz -C themes .
+      assets: knurl.tar.gz
